@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-## I'm Currently a Comp Sci Student, and Software Developer 😛!
+## I'm Currently a Comp Sci Student, and Software Developer !
 - 😃 You Can Check Out My First Version of My [Portfolio](https://brandonsportfolio.netlify.app/)!
 - 😃 Or My Latest Version of My [Portfolio](https://brandoncodes.netlify.app/)!
 - 👨‍💻 Learning Full Stack Development, With an Emphasis on Front End
