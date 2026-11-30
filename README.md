@@ -3,7 +3,7 @@
 Full Stack Developer at **PayPal**, based in San Jose, CA. I build product features, developer tools, and CI/CD systems, and I like making engineering teams faster.
 
 - 💼 **Now:** Full Stack Developer II at PayPal, working on Buy Now, Pay Later (Pay Later messaging, shared Go libraries, analytics pipelines, and CI/CD)
-- 🛠️ **Building:** a TypeScript CLI that helps developers and their coding agents find and fix failed CI checks (100+ installs in its first week)
+- 🛠️ **Building:** a TypeScript CLI at PayPal that helps developers and their coding agents find and fix failed CI checks (100+ installs in its first week)
 - 🔭 **Before:** Software Engineer at LinkedIn, building telemetry, deployment-debugging, and flaky-test tooling
 - 🚀 **Founder:** Co-founded Ringer Communications, a platform for AI voice agents for restaurants and retail (CTO, then CEO)
 - 🎓 B.S. in Computer Science, Sonoma State University
